@@ -89,4 +89,5 @@ Le fichier vide `.nojekyll` désactive le traitement Jekyll : la page est servie
 
 ## Licence
 
-MIT — voir [LICENSE](LICENSE).
+Tous droits réservés — voir [LICENSE](LICENSE). Aucune réutilisation, copie ou
+redistribution n'est autorisée sans accord écrit préalable.
