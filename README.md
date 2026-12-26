@@ -76,7 +76,9 @@ Aucune installation, aucun build, aucune dépendance externe.
 
 ### GitHub Pages
 
-Le workflow `.github/workflows/pages.yml` publie automatiquement la page à chaque `push` sur `main`. Pour l'activer : **Settings → Pages → Source : GitHub Actions**.
+Le site est publié depuis la branche `main` (**Settings → Pages → Source : Deploy from a branch → `main` / `(root)`**) et se met à jour à chaque `push`.
+
+Le fichier vide `.nojekyll` désactive le traitement Jekyll : la page est servie telle quelle, sans transformation.
 
 ## Repères de sécurité
 
